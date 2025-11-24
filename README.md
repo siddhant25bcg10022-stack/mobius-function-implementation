@@ -3,9 +3,9 @@ This project explores the Möbius Function μ(n), a fundamental arithmetic funct
 
 PROGRAM.PY
 
-def mobius(n):
-    if n == 1:
-        return 1
+    def mobius(n):
+     if n == 1:
+         return 1
 
     count = 0
     i = 2
@@ -29,8 +29,7 @@ def mobius(n):
         return -1
     else:
         return 1
-
-
-# User section
-num = int(input("Enter n: "))
-print("μ(", num, ") =", mobius(num))
+        
+    # User section
+        num = int(input("Enter n: "))
+        print("μ(", num, ") =", mobius(num))
